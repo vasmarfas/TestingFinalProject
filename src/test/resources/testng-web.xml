@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Wikipedia Web Tests Suite" parallel="false" verbose="1">
+    <test name="Wikipedia Main Page Tests">
+        <classes>
+            <class name="tests.web.WikipediaMainPageTest"/>
+        </classes>
+    </test>
+
+    <test name="Wikipedia Search Tests">
+        <classes>
+            <class name="tests.web.WikipediaSearchTest"/>
+        </classes>
+    </test>
+
+    <test name="Wikipedia Article Tests">
+        <classes>
+            <class name="tests.web.WikipediaArticleTest"/>
+        </classes>
+    </test>
+</suite>
+
